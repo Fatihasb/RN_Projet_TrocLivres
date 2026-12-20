@@ -4,10 +4,15 @@ export const colors = {
   primary: '#1F4E79',
   background: '#F5F7FA',
   text: '#222222',
+  textSecondary: '#7F7F7F',
   muted: '#666666',
   error: '#C0392B',
   white: '#FFFFFF',
   border: '#CCCCCC',
+  card: '#F2F2F2',
+  thumbnail: '#BFBFBF',
+  success: '#047857',
+  danger: '#DC2626',
 };
 
 export const formStyles = StyleSheet.create({

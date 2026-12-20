@@ -10,7 +10,7 @@ const Tab = createBottomTabNavigator();
 export default function MainTabs() {
   return (
     <Tab.Navigator screenOptions={{ tabBarActiveTintColor: colors.primary }}>
-      <Tab.Screen name="Catalogue" component={CatalogScreen} />
+      <Tab.Screen name="Catalogue" component={CatalogScreen} options={{ headerShown: false }} />
       <Tab.Screen name="MesPrets" component={LoansScreen} options={{ title: 'Mes prêts' }} />
       <Tab.Screen name="Profil" component={ProfileScreen} />
     </Tab.Navigator>

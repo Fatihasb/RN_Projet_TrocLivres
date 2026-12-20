@@ -12,7 +12,7 @@ Enseignante : Pr. AZROUMAHLI Chaimae
 
 ## Fonctionnalités
 - Inscription, connexion et déconnexion (session conservée)
-- Catalogue de livres avec recherche et filtres
+- Catalogue de démonstration (30 livres) avec recherche insensible aux accents, filtres par matière/disponibilité et favoris par compte
 - Ajout, modification et suppression d'un livre
 - Récupération des infos d'un livre par ISBN (API Open Library)
 - Demandes d'emprunt, suivi des prêts et des retours
@@ -33,6 +33,11 @@ npm install
 npx expo start
 ```
 Scanner le QR code avec l'application Expo Go.
+
+Pour lancer la version web :
+```
+npm run web
+```
 
 ## Documentation
 Le cahier des charges et les autres documents sont dans le dossier `docs/`.
