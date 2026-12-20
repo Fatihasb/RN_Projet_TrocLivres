@@ -3,6 +3,7 @@
 Application mobile de prêt et d'échange de livres entre étudiants d'un même établissement (manuels, romans, polycopiés), avec suivi des emprunts et des retours.
 
 Projet de Développement Mobile avec React Native - 4IIR - EMSI
+
 Enseignante : Pr. AZROUMAHLI Chaimae
 
 ## Membres
